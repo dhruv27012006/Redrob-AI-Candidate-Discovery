@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sentence-transformers
+transformers
+torch
+numpy
+pandas
+scikit-learn
+python-multipart
+orjson
+tqdm
+python-docx
+openpyxl
